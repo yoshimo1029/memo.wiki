@@ -13,3 +13,13 @@
 ## 静的解析ツール
  - ネストの深さや条件の数等を表してくれる
  - RuboCop(Ruby),SonarQube(Java)等に加え、サービス化したSideCIなんかも
+
+## 単体テスト自動化ツール
+ - Ruby:RSpec
+ - Java:Unit
+ - JavaScript:Mocha,Jest
+
+## CIサーバ
+### 継続的インテグレーションサーバ。各モジュール・設定をビルド・テスト・デプロイし、結果通知してくれる
+ - Jenkins, CircleCI, TravisCI
+
